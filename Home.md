@@ -1,9 +1,9 @@
 # BACS project structure
 
 ## 3rd party dependencies
-http://www.boost.org
-https://github.com/google/protobuf
-http://www.grpc.io
+- http://www.boost.org
+- https://github.com/google/protobuf
+- http://www.grpc.io
 
 ## External dependencies
 https://github.com/bunsanorg/pm package manager
